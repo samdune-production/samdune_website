@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html>
 <head>
@@ -17,3 +18,122 @@
     
 </body>
 </html>
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- The <head> holds info ABOUT the page. Nothing here shows on screen. -->
+    <meta charset="UTF-8">
+    <!-- This line makes the site look right on phones. Always keep it. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samdune | Projects</title>
+    <meta name="description" content="Samdune: a gallery of my past and future projects.">
+
+    <!-- Fonts from Google Fonts. "Cinzel" for headings, "Inter" for body text. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Your styles live in style.css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== TOP BAR / NAVIGATION ========== -->
+    <header class="site-header">
+        <a href="#top" class="logo">SAMDUNE</a>
+
+        <!-- This button only shows on small screens (phones) -->
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+
+        <nav class="nav">
+            <!-- Each link jumps to the section with the matching id="" -->
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="top">
+
+        <!-- ========== HERO (the big intro at the top) ========== -->
+        <section class="hero">
+            <p class="eyebrow">Welcome, dear visitor</p>
+            <h1>Samdune</h1>
+            <p class="tagline">A gallery of all my past and future projects.</p>
+            <a href="#projects" class="button">See my work</a>
+        </section>
+
+        <!-- ========== PROJECTS ========== -->
+        <section id="projects" class="section">
+            <h2>Projects</h2>
+
+            <div class="grid">
+
+                <!--
+                    ONE PROJECT CARD = everything from <article> to </article>.
+                    To add a project: copy a whole card, paste it below, and change the text.
+                -->
+                <article class="card">
+                    <div class="card-image">⬡</div>
+                    <div class="card-body">
+                        <span class="tag">Game · Godot</span>
+                        <h3>Knights at the Hexagon</h3>
+                        <p>A strategy game on a hex map where you see the battle through the king's eyes.</p>
+                        <a href="#" class="card-link">Learn more →</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">✦</div>
+                    <div class="card-body">
+                        <span class="tag">Web</span>
+                        <h3>This Website</h3>
+                        <p>My first hand-built site, made with plain HTML, CSS and JavaScript.</p>
+                        <a href="https://github.com/samdune-production/samdune_website" class="card-link">View code →</a>
+                    </div>
+                </article>
+
+                <!-- "coming-soon" adds a dimmed look (see style.css) -->
+                <article class="card coming-soon">
+                    <div class="card-image">?</div>
+                    <div class="card-body">
+                        <span class="tag">Coming soon</span>
+                        <h3>Next Project</h3>
+                        <p>Something new is on the way. Check back later!</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ========== ABOUT ========== -->
+        <section id="about" class="section narrow">
+            <h2>About</h2>
+            <p>
+                Hi! I'm the person behind Samdune. Write a few sentences here about who you are,
+                what you like to make, and what you're learning right now.
+            </p>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact" class="section narrow">
+            <h2>Contact</h2>
+            <p>Want to talk about a project? Reach out:</p>
+            <!-- Change the email after "mailto:" AND the text between the tags -->
+            <a href="mailto:hello@samdune.com" class="button">hello@samdune.com</a>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <!-- script.js fills in the current year inside this <span> -->
+        <p>© <span id="year"></span> Samdune</p>
+    </footer>
+
+    <!-- Load JavaScript last, so the page shows up first -->
+    <script src="script.js"></script>
+</body>
+</html>
+>>>>>>> 312210fc8706bc42c63e2563ce2eca29fd1c8370

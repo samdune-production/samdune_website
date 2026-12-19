@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body {
             background-color: #720E07;
             color: #EECF6D;
@@ -21,3 +22,298 @@ Golden Earth   #8B6220 <br>
 Molten Lava    #720E07 <br> 
 Night Bordeaux #45050C <br> 
 */
+=======
+/*
+  ============================================================
+  COLOR PALETTE
+  These are "variables". Change a color here and it changes
+  everywhere on the site.
+  ============================================================
+*/
+:root {
+    --jasmine: #EECF6D;   /* Jasmine yellow - main text / highlights */
+    --bronze:  #D5AC4E;   /* Golden Bronze - buttons, accents        */
+    --earth:   #8B6220;   /* Golden Earth  - borders, tags           */
+    --lava:    #720E07;   /* Molten Lava   - cards, hero glow        */
+    --bordeaux:#45050C;   /* Night Bordeaux - page background        */
+    --ink:     #2a0307;   /* extra-dark shade for depth              */
+
+    --heading-font: 'Cinzel', Georgia, serif;
+    --body-font: 'Inter', Arial, sans-serif;
+}
+
+/* ---------- Basic reset: makes sizes behave predictably ---------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;   /* smooth scrolling when you click nav links */
+}
+
+body {
+    background-color: var(--bordeaux);
+    color: var(--jasmine);
+    font-family: var(--body-font);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--bronze);
+}
+
+h1, h2, h3 {
+    font-family: var(--heading-font);
+    line-height: 1.2;
+}
+
+/* ============================================================
+   HEADER / NAV
+   ============================================================ */
+.site-header {
+    position: sticky;          /* stays at the top while you scroll */
+    top: 0;
+    z-index: 10;
+    display: flex;             /* puts logo and nav side by side */
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: rgba(42, 3, 7, 0.9);
+    border-bottom: 1px solid var(--earth);
+}
+
+.logo {
+    font-family: var(--heading-font);
+    font-weight: 800;
+    font-size: 1.3rem;
+    letter-spacing: 0.2em;
+    color: var(--jasmine);
+    text-decoration: none;
+}
+
+.nav a {
+    margin-left: 1.5rem;
+    color: var(--jasmine);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav a:hover {
+    color: var(--bronze);
+}
+
+.menu-toggle {
+    display: none;             /* hidden on big screens */
+    background: none;
+    border: none;
+    color: var(--jasmine);
+    font-size: 1.6rem;
+    cursor: pointer;
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero {
+    min-height: 80vh;          /* 80% of the screen height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 1.5rem;
+    /* a soft lava-colored glow behind the title */
+    background: radial-gradient(circle at center, var(--lava) 0%, var(--bordeaux) 70%);
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    font-size: 0.85rem;
+    color: var(--bronze);
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    font-size: clamp(3rem, 10vw, 6rem);   /* shrinks on phones, grows on desktops */
+    letter-spacing: 0.1em;
+}
+
+.tagline {
+    font-size: 1.25rem;
+    margin: 1rem 0 2rem;
+    opacity: 0.9;
+}
+
+/* ---------- Buttons ---------- */
+.button {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    background: var(--bronze);
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 999px;      /* pill shape */
+    transition: transform 0.2s, background 0.2s;
+}
+
+.button:hover {
+    background: var(--jasmine);
+    transform: translateY(-2px);
+}
+
+/* ============================================================
+   SECTIONS
+   ============================================================ */
+.section {
+    max-width: 1100px;
+    margin: 0 auto;            /* centers the section */
+    padding: 5rem 1.5rem;
+}
+
+.section.narrow {
+    max-width: 700px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+/* a little gold line under each section title */
+.section h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--bronze);
+    margin: 0.8rem auto 0;
+}
+
+.section.narrow p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* ============================================================
+   PROJECT CARDS
+   ============================================================ */
+.grid {
+    display: grid;
+    /* as many columns as fit, each at least 260px wide */
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background: var(--lava);
+    border: 1px solid var(--earth);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* The top part of the card. Later you can swap the symbol for a real
+   picture:  <img src="images/my-project.jpg" alt="My project">  */
+.card-image {
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+    color: var(--bronze);
+    background: linear-gradient(135deg, var(--ink), var(--lava));
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 0.2rem 0.6rem;
+    border: 1px solid var(--earth);
+    border-radius: 4px;
+    color: var(--bronze);
+    margin-bottom: 0.8rem;
+}
+
+.card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    opacity: 0.85;
+    margin-bottom: 1rem;
+}
+
+.card-link {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.coming-soon {
+    opacity: 0.55;
+    border-style: dashed;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid var(--earth);
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+/* ============================================================
+   PHONES (screens narrower than 640px)
+   Everything inside here only applies on small screens.
+   ============================================================ */
+@media (max-width: 640px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav {
+        display: none;         /* hide links until the ☰ button is tapped */
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background: var(--ink);
+        border-bottom: 1px solid var(--earth);
+    }
+
+    .nav.open {
+        display: flex;         /* script.js adds "open" when ☰ is tapped */
+    }
+
+    .nav a {
+        margin: 0;
+        padding: 1rem 2rem;
+    }
+}
+>>>>>>> 312210fc8706bc42c63e2563ce2eca29fd1c8370
