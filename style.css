@@ -1,28 +1,3 @@
-<<<<<<< HEAD
-body {
-            background-color: #720E07;
-            color: #EECF6D;
-            text-align: center;
-            font-family: Arial, sans-serif;
-        }
-
-        h1 {
-            font-size: 60px;
-        }
-
-        p {
-            font-size: 20px;
-            color: #45050C;
-        }
-/* 
-color pallet:          <br> 
-Jasmine yellow #EECF6D <br> 
-Golden Bronze  #D5AC4E <br> 
-Golden Earth   #8B6220 <br> 
-Molten Lava    #720E07 <br> 
-Night Bordeaux #45050C <br> 
-*/
-=======
 /*
   ============================================================
   COLOR PALETTE
@@ -316,4 +291,3 @@ h1, h2, h3 {
         padding: 1rem 2rem;
     }
 }
->>>>>>> 312210fc8706bc42c63e2563ce2eca29fd1c8370
