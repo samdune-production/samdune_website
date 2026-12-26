@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        A PROJECT PAGE. It uses the same style.css and script.js as your homepage,
+        so it automatically matches the look of the rest of the site.
+        To make a page for another project: copy this file, rename it
+        (e.g. my-next-project.html), change the text, and link to it from a card.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knights at the Hexagonal Table | Samdune</title>
+    <meta name="description" content="Knights at the Hexagonal Table: a turn-based strategy game made in Godot, seen through the eyes of your king.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== TOP BAR ==========
+         On this page the links start with "index.html", so they go back
+         to the homepage and jump to the right section there. -->
+    <header class="site-header">
+        <a href="index.html" class="logo"><img src="images/samdune-name.svg" alt="Samdune"></a>
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+        <nav class="nav">
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ========== PAGE TITLE ========== -->
+        <section class="page-hero">
+            <span class="tag">Game · Godot</span>
+            <h1>Knights at the Hexagonal Table</h1>
+            <p class="tagline">A strategy game where you command your kingdom through the eyes of your king.</p>
+            <div class="button-row">
+                
+                <a href="https://samduneproductions.itch.io/knights-at-the-hexagon-table" class="button" target="_blank" rel="noopener">Play on itch.io</a>
+                <a href="index.html#projects" class="button secondary">← Back to projects</a>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT THE GAME ==========
+             This is a first draft written from your game idea. Rewrite it in your own words! -->
+        <section class="section prose">
+            <h2>About the game</h2>
+            <p>
+                You start the game in first-person, as your king. From there you build up your kingdom,
+                raise armies and try to be the last king standing.
+            </p>
+            <ul>
+                <li><strong>Command radius:</strong> your king and your forts can only build and control troops close by, so where you stand matters.</li>
+                <li><strong>See through their eyes:</strong> you can jump into the view of your king and your generals, but not your foot soldiers. That leaves blind spots your opponents can use.</li>
+                <li><strong>Grow your cities:</strong> tents become forts, forts become castles, each run by a duke.</li>
+                <li><strong>Win condition:</strong> defeat every other king.</li>
+                <li><strong>Play with friends:</strong> take your turns whenever you want, on phone or computer.</li>
+            </ul>
+        </section>
+
+        <!-- ========== HOW I MADE IT ==========
+             Tell the story: what you used, what was hard, what you learned. -->
+        <section class="section prose">
+            <h2>How I made it</h2>
+            <p>
+                I built the game in <strong>Godot</strong>. The map is made of hexagon tiles with different heights.
+            </p>
+            <p>
+                Partway through, the project got too tangled, so I restarted it from zero with a clear,
+                step-by-step plan. That was the best decision I made on this game.
+            </p>
+            <p>
+                <!-- Add more here: a problem you solved, something you're proud of, what's next... -->
+                Starting from scratch again made the progress way faster and smoother, i made sure that this time i had clear codes
+                that did not require other code necesarily, the forst time i would code something and it would break everything but using 
+                OOP is definitly the way to go, now i can add things easier or remove things without breaking the game, with a clear step by step
+                plan and a map of what needs to exist before something else made the development much faster, i recommend to everyone when programming:
+                stop coding and take a piece of paper, write down what needs to happen or exist before you can continue.
+                Example: first thing i needed is a tile based floor, then i need player movement, then i can add a player
+                later: the floor needs to have different heights, ok easy add a code that changes that, dont start with a floor that changes heights from the getgo
+
+                
+            </p>
+
+            <!-- ========== SCREENSHOTS ==========
+                 1. Put your pictures in the "images" folder (e.g. images/knights-1.png)
+                 2. Replace each <div class="placeholder">...</div> with:
+                    <img src="images/knights-1.png" alt="Short description of the picture"> -->
+            <div class="screens">
+                <div class="placeholder">Screenshot 1</div>
+                <div class="placeholder">Screenshot 2</div>
+                <div class="placeholder">Screenshot 3</div>
+            </div>
+        </section>
+
+        <!-- ========== PLAY IT ========== -->
+        <section class="section prose">
+            <div class="play-box">
+                <h2>Want to play?</h2>
+                <p>The game runs right in your browser on itch.io.</p>
+                <a href="https://samduneproductions.itch.io/knights-at-the-hexagon-table" class="button" target="_blank" rel="noopener">Play on itch.io</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Samdune</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

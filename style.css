@@ -59,6 +59,12 @@ h1, h2, h3 {
     border-bottom: 1px solid var(--earth);
 }
 
+.logo img {
+    display: block;
+    height: 30px;              /* the name in the top bar */
+    width: auto;
+}
+
 .logo {
     font-family: var(--heading-font);
     font-weight: 800;
@@ -99,8 +105,8 @@ h1, h2, h3 {
     align-items: center;
     text-align: center;
     padding: 4rem 1.5rem;
-    /* a soft lava-colored glow behind the title */
-    background: radial-gradient(circle at center, var(--lava) 0%, var(--bordeaux) 70%);
+    /* same red as the logo's background, so the logo blends in */
+    background: #761202;
 }
 
 .eyebrow {
@@ -112,8 +118,13 @@ h1, h2, h3 {
 }
 
 .hero h1 {
-    font-size: clamp(3rem, 10vw, 6rem);   /* shrinks on phones, grows on desktops */
-    letter-spacing: 0.1em;
+    width: min(700px, 100%);   /* logo is 700px wide at most, but never wider than the screen */
+}
+
+.hero-logo {
+    display: block;
+    width: 100%;               /* fill the h1 box above */
+    height: auto;              /* keeps the shape, doesn't stretch it */
 }
 
 .tagline {
@@ -290,4 +301,106 @@ h1, h2, h3 {
         margin: 0;
         padding: 1rem 2rem;
     }
+}
+
+/* ============================================================
+   PROJECT PAGES (like knights-at-the-hexagon.html)
+   ============================================================ */
+.page-hero {
+    text-align: center;
+    padding: 5rem 1.5rem 3rem;
+    background: radial-gradient(circle at center, var(--lava) 0%, var(--bordeaux) 75%);
+}
+
+.page-hero h1 {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    margin: 0.5rem 0 1rem;
+}
+
+.page-hero .tagline {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+.button-row {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;           /* buttons stack on small phones */
+}
+
+/* an outlined button, for less important actions */
+.button.secondary {
+    background: transparent;
+    color: var(--jasmine);
+    border: 2px solid var(--bronze);
+}
+.button.secondary:hover {
+    background: var(--bronze);
+    color: var(--ink);
+}
+
+/* a text section on a project page: left-aligned, easy to read */
+.prose {
+    max-width: 760px;
+}
+.prose h2 {
+    text-align: left;
+}
+.prose h2::after {
+    margin-left: 0;            /* gold line on the left, under the title */
+}
+.prose p,
+.prose li {
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+}
+.prose ul {
+    padding-left: 1.3rem;
+}
+.prose strong {
+    color: var(--bronze);
+}
+
+/* screenshots: as many columns as fit */
+.screens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+.screens img,
+.screens .placeholder {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--earth);
+}
+.screens .placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--ink);
+    color: var(--earth);
+    font-size: 0.9rem;
+}
+
+/* the "Play it" box at the bottom */
+.play-box {
+    text-align: center;
+    background: var(--lava);
+    border: 1px solid var(--earth);
+    border-radius: 12px;
+    padding: 2.5rem 1.5rem;
+    margin-top: 1rem;
+}
+.play-box p {
+    margin-bottom: 1.5rem;
+}
+.play-box h2 {
+    text-align: center;
+}
+.play-box h2::after {
+    margin: 0.8rem auto 0;     /* center the gold line in the play box */
 }

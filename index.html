@@ -20,7 +20,7 @@
 
     <!-- ========== TOP BAR / NAVIGATION ========== -->
     <header class="site-header">
-        <a href="#top" class="logo">SAMDUNE</a>
+        <a href="#top" class="logo"><img src="images/samdune-name.svg" alt="Samdune"></a>
 
         <!-- This button only shows on small screens (phones) -->
         <button class="menu-toggle" aria-label="Open menu">☰</button>
@@ -38,7 +38,10 @@
         <!-- ========== HERO (the big intro at the top) ========== -->
         <section class="hero">
             <p class="eyebrow">Welcome, dear visitor</p>
-            <h1>Samdune</h1>
+            <!-- YOUR LOGO
+                 src = where the picture is (the "images" folder, file "logo.svg")
+                 alt = text for screen readers and search engines, shown if the picture can't load -->
+            <h1><img src="images/logo.svg" alt="Samdune" class="hero-logo"></h1>
             <p class="tagline">A gallery of all my past and future projects.</p>
             <a href="#projects" class="button">See my work</a>
         </section>
@@ -59,7 +62,8 @@
                         <span class="tag">Game · Godot</span>
                         <h3>Knights at the Hexagonal Table</h3>
                         <p>A strategy game on a hex map where you see the battle through the king's eyes.</p>
-                        <a href="#" class="card-link">Learn more →</a>
+                        <!-- href = the page this link opens. It's a file in the same folder as index.html -->
+                        <a href="knights-at-the-hexagon.html" class="card-link">Learn more →</a>
                     </div>
                 </article>
 
